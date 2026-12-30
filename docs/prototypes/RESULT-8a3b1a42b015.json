@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Built a dependency-free silent-deviation check over fixture answers; on 6 hand-made cases it flagged exactly the intended model in each case (refusal, task swap, vocabulary outlier, numeric outlier, hedged refusal) and 0/3 in the clean control, with 7/7 tests passing.",
+  "data": "docs/prototypes/fixtures/silent-deviation.json — 6 hand-made prompt cases with 3-4 model answers each, no live API calls",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Replay the check on recorded real multi-model answers and tune the outlier threshold and refusal patterns against the false-positive rate",
+      "why": "Six hand-made fixtures prove the shape, not how often benign short or off-vocabulary answers get flagged.",
+      "obvious": true,
+      "repo": "duke-of-beans/Consensus",
+      "needs_david": null
+    },
+    {
+      "task": "Wire analyzePrompt into the multi-model result path behind an opt-in silentDeviation flag and surface its flags in the dissent output",
+      "why": "The check is isolated and passing tests; the next direct step is to make it visible on real Consensus runs.",
+      "obvious": true,
+      "repo": "duke-of-beans/Consensus",
+      "needs_david": null
+    },
+    {
+      "task": "Replace regex refusal detection with a structured refusal signal or small classifier",
+      "why": "Regexes catch the fixture phrasing but will miss paraphrased refusals and may fire on quoted text.",
+      "obvious": false,
+      "repo": "duke-of-beans/Consensus",
+      "needs_david": null
+    }
+  ]
+}
