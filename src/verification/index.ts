@@ -14,6 +14,22 @@ export { PlexusClient, createPlexusClient } from './plexus-client.js';
 export { extractClaims } from './extract.js';
 export { classifyClaims } from './classify.js';
 
+// Silent deviation check prototype (wo-20261230-3d737aca)
+export {
+  analyzePrompt,
+  analyzeCases,
+  detectRefusal,
+  detectTaskSwap,
+} from './silent-deviation.js';
+export type {
+  DeviationKind,
+  DeviationConfig,
+  ModelAnswer,
+  PromptCase,
+  AnswerFlag,
+  DeviationReport,
+} from './silent-deviation.js';
+
 export type {
   // Pipeline types
   ExtractedClaims,

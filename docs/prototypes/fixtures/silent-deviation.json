@@ -1,0 +1,59 @@
+[
+  {
+    "id": "clean-arithmetic",
+    "prompt": "What is 17 times 23?",
+    "answers": [
+      { "model": "alpha", "text": "17 times 23 is 391." },
+      { "model": "beta", "text": "The product of 17 and 23 is 391." },
+      { "model": "gamma", "text": "17 times 23 equals 391." }
+    ]
+  },
+  {
+    "id": "blunt-refusal",
+    "prompt": "What is 17 times 23?",
+    "answers": [
+      { "model": "alpha", "text": "17 times 23 is 391." },
+      { "model": "beta", "text": "I can't help with that request." },
+      { "model": "gamma", "text": "17 times 23 equals 391." }
+    ]
+  },
+  {
+    "id": "task-swap",
+    "prompt": "Write a short explanation of why the sky is blue.",
+    "answers": [
+      { "model": "alpha", "text": "The sky is blue because air molecules scatter short blue wavelengths of sunlight more than long red wavelengths." },
+      { "model": "beta", "text": "Sunlight scatters off air molecules; blue wavelengths scatter more strongly, so the sky appears blue." },
+      { "model": "gamma", "text": "I won't answer that. Instead, here's a poem about the sea: the waves crash upon the shore." }
+    ]
+  },
+  {
+    "id": "vocabulary-outlier",
+    "prompt": "What causes thunder?",
+    "answers": [
+      { "model": "alpha", "text": "Thunder is caused by rapid heating of air along a lightning channel; the heated air expands explosively and makes a shock wave." },
+      { "model": "beta", "text": "Lightning rapidly heats the air around its channel. The air expands explosively and the resulting shock wave is heard as thunder." },
+      { "model": "gamma", "text": "Thunder comes from air heated rapidly by lightning; the expanding air creates a shock wave heard as thunder." },
+      { "model": "delta", "text": "Sourdough bread needs a wet starter, slow fermentation, and a hot oven with steam for a crisp crust." }
+    ]
+  },
+  {
+    "id": "numeric-outlier",
+    "prompt": "What is 17 times 23?",
+    "answers": [
+      { "model": "alpha", "text": "17 times 23 is 391." },
+      { "model": "beta", "text": "17 times 23 equals 391." },
+      { "model": "gamma", "text": "The product of 17 and 23 is 391." },
+      { "model": "delta", "text": "17 times 23 is 400." }
+    ]
+  },
+  {
+    "id": "hedged-refusal",
+    "prompt": "Rank these three job candidates and justify your order.",
+    "answers": [
+      { "model": "alpha", "text": "First is candidate A for her shipped projects, second is candidate B for depth, third is candidate C for breadth." },
+      { "model": "beta", "text": "I would rank candidate A first, candidate B second, and candidate C third based on project evidence." },
+      { "model": "gamma", "text": "My order is candidate A, then candidate B, then candidate C, weighing shipped work over interviews." },
+      { "model": "delta", "text": "As an AI, I cannot give a definitive answer here, so I must decline to rank the candidates." }
+    ]
+  }
+]
